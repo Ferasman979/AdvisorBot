@@ -5,20 +5,33 @@ A simple web application that leverages Retrieval-Augmented Generation (RAG) and
 
 ## Features
 
-- Extracts and chunks text from a `.docx` file with legal content.
-- Backend retrieval of relevant document sections based on user queries.
-- Uses Perplexity AI conversational API for generating accurate answers grounded in the document context.
+- Extracts and chunks text from a .docx file with legal content.
+
+- Generates semantic embeddings with Hugging Face (sentence-transformers/all-MiniLM-L6-v2).
+
+- Retrieves the most relevant chunks for a user’s question (semantic similarity search).
+
+- Uses Perplexity AI conversational API for generating grounded answers based only on retrieved context.
+
 - Frontend chat interface for seamless user interaction.
-- Secure handling of API keys with environment variables.
+
+- Secure handling of API keys with environment variables (.env).
+
 - Easy deployment with Node.js backend and static frontend.
 
 ## Technologies
 
-- Node.js, Express.js backend
-- Perplexity AI API for chat completions
-- Mammoth.js for `.docx` text extraction
-- Plain JavaScript and HTML for frontend UI
-- CORS and dotenv for security and environment configuration
+- Backend: Node.js, Express.js
+
+- Retrieval: Hugging Face Inference API (@huggingface/inference)
+
+- Generation: Perplexity AI API
+
+- Document parsing: Mammoth.js for .docx extraction
+
+- Frontend: Plain JavaScript, HTML, and CSS
+
+- Other utilities: CORS, dotenv, cosine-similarity
 
 ## Usage
 
