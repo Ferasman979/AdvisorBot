@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+#chat-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#chat-output {
+  border: 1px solid #ccc;
+  padding: 10px;
+  height: 300px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.message {
+  margin-bottom: 10px;
+}
+
+.user {
+  text-align: right;
+  font-weight: bold;
+}
+
+.bot {
+  text-align: left;
+  font-style: italic;
+}
