@@ -36,7 +36,7 @@ A simple web application that leverages Retrieval-Augmented Generation (RAG) and
 ## Usage
 
 1. Add your own `.docx` document containing legal information about the lawyer.
-2. Set your Perplexity API key in `.env`.
+2. Set your Perplexity API key and Hugging Face token in `.env`.
 3. Run the Node.js server to serve API requests and handle document retrieval.
 4. Open the frontend, ask legal questions, and get precise answers based on your document.
 
