@@ -2,6 +2,7 @@
 # Lawyer Chatbot Web App
 
 A simple web application that leverages Retrieval-Augmented Generation (RAG) and the Perplexity AI API to answer legal questions based strictly on a provided lawyer's document in `.docx` format.
+<img width="1914" height="860" alt="Screenshot 2025-09-29 134931" src="https://github.com/user-attachments/assets/7dcc4747-8e15-4dec-b7f3-d5f1f0a8262f" />
 
 ## Features
 
